@@ -1,6 +1,49 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f97316"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>ふたり分担</title><style>
-*{box-sizing:border-box}body{margin:0;background:#fffaf4;color:#29343b;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif}button,input,select{font:inherit}header{position:sticky;top:0;z-index:4;background:#fffffff2;border-bottom:1px solid #ffedd5;padding:13px 15px;display:flex;justify-content:space-between;align-items:center}header small{display:block;color:#f97316;font-weight:800;letter-spacing:.12em}header b{font-size:21px}.status{border:0;background:#fff1e7;color:#c2410c;border-radius:99px;padding:7px 10px;font-size:11px;font-weight:800}.header-actions{display:flex;align-items:center;gap:6px}.version-badge{font-size:10px;font-weight:900;color:#c2410c;background:#fff7ed;border:1px solid #fed7aa;border-radius:99px;padding:6px 8px;white-space:nowrap}.update-btn{border:0;background:#f97316;color:#fff;border-radius:99px;padding:7px 10px;font-size:11px;font-weight:900;white-space:nowrap}.update-btn:disabled{opacity:.65}.update-note{position:fixed;top:70px;left:50%;transform:translateX(-50%);z-index:20;background:#263238;color:#fff;border-radius:99px;padding:9px 14px;font-size:12px;display:none;box-shadow:0 8px 24px #0003}.update-note.show{display:block}main{max-width:850px;margin:auto;padding:12px 12px 82px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:#fff;border-radius:16px;padding:14px;margin-bottom:10px;box-shadow:0 3px 12px #7c2d120d}.row{display:flex;justify-content:space-between;gap:8px;align-items:center}.muted{font-size:12px;color:#78909c}.big{font-size:19px;font-weight:900}.orange{color:#f97316;font-weight:800}.bar{height:9px;border-radius:10px;overflow:hidden;display:flex;background:#eee;margin-top:8px}.bar i:first-child{background:#f97316}.bar i:last-child{background:#fbbf24}.chip,.day,.primary{border:0;border-radius:11px;padding:9px 11px;font-weight:800}.chip,.day{background:#fff1e7;color:#c2410c}.on,.primary{background:#f97316!important;color:#fff!important}.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}label{display:block;font-size:12px;color:#64748b;margin-top:7px}input,select{width:100%;padding:9px;margin-top:4px;border:1px solid #e5e7eb;border-radius:10px;background:#fff}.full{width:100%;margin-top:10px}.nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid #ffedd5;padding-bottom:env(safe-area-inset-bottom)}.nav button{border:0;background:#fff;padding:9px 1px;color:#94a3b8;font-weight:800;font-size:10px;white-space:nowrap;min-width:0}.nav button span{display:block;font-size:18px;line-height:20px}.nav .on{color:#f97316!important;background:#fff!important}.hide{display:none}.modal{display:none;position:fixed;inset:0;background:#26323899;z-index:10;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.panel{width:min(420px,100%);padding:20px;background:#fff;border-radius:18px}.memo{background:#fff1e7;padding:9px;border-radius:11px;margin:7px 0}.tabs,.days,.addline{display:flex;gap:6px;flex-wrap:wrap}.day{border-radius:99px}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.week button{border:0;border-radius:9px;padding:6px 1px;background:#fff1e7}.mission{background:linear-gradient(135deg,#fff7ed,#fffbeb);border:1px solid #fed7aa}.stage{min-height:96px;display:grid;place-items:center;text-align:center;background:#fff;border-radius:14px;margin:10px 0}.person{font-size:28px;font-weight:900;color:#f97316}.stage.spin{animation:pulse .45s infinite alternate}.stage.spin .person{animation:flip .14s infinite}@keyframes pulse{to{transform:scale(1.015);box-shadow:0 0 0 8px #f9731608}}@keyframes flip{from{opacity:.3;transform:translateY(3px)}to{opacity:1;transform:translateY(-2px)}}.candidate{display:flex;gap:6px;margin-top:6px}.candidate span{flex:1;background:#fff;padding:8px;border-radius:9px}.candidate button{border:0;background:none}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.slot{border:2px solid #ffedd5;border-radius:14px;overflow:hidden;background:#fffaf6}.slot>div{padding:9px}.slot input{display:none}.empty-photo{aspect-ratio:4/3;display:grid!important;place-items:center;color:#94a3b8}.task{display:grid;grid-template-columns:auto 1fr auto;gap:9px;align-items:center;padding:10px 12px;border-left:4px solid #f97316}.task.done{opacity:.66;border-left-color:#34a853}.task.done .task-name{text-decoration:line-through}.check{width:28px;height:28px;border-radius:50%;border:2px solid #fdba74;background:#fff;color:transparent;font-weight:900}.check.done{background:#34a853;border-color:#34a853;color:#fff}.task-name{font-weight:800}.task-meta{font-size:11px;color:#78909c;margin-top:2px}.who{font-size:11px;background:#fff1e7;color:#c2410c;border-radius:99px;padding:5px 8px;font-weight:800}.comment-row{grid-column:2/4;display:flex;gap:5px}.comment-row input{margin:0;padding:7px}.comment-row button{padding:7px 10px}.nameedit{font-weight:800;font-size:16px}.section-title{margin:14px 0 8px}.done-summary{font-size:12px;color:#64748b;margin-left:5px}.memo-edit{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:end}.memo-edit input{margin:4px 0 0}.memo-edit button{padding:8px 10px}.compact-item{padding:9px 11px}.compact-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:8px;align-items:center}.compact-name{font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.compact-owner{font-size:11px;background:#fff1e7;color:#c2410c;border-radius:99px;padding:5px 8px;font-weight:800}.compact-weight{font-size:11px;color:#64748b;white-space:nowrap}.edit-toggle{border:0;background:#f97316;color:#fff;border-radius:9px;padding:6px 9px;font-size:11px;font-weight:800}.edit-body{border-top:1px solid #ffedd5;margin-top:9px;padding-top:7px}.history-grid{display:grid;grid-template-columns:1fr;gap:10px}.history-day{display:grid;grid-template-columns:54px minmax(0,1fr);border:1px solid #ffedd5;border-radius:12px;overflow:hidden;background:#fff;min-width:0}.history-date{display:grid;place-items:center;padding:8px 5px;font-size:12px;font-weight:900;background:#fffaf4;border-right:1px solid #ffedd5}.history-photos{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ffedd5;min-width:0}.history-pic{position:relative;min-height:116px;max-height:220px;background:#f8fafc;display:grid;place-items:center;color:#94a3b8;font-size:10px;overflow:hidden}.history-pic img{width:100%;height:100%;max-height:220px;object-fit:contain;background:#f8fafc}.history-pic span{position:absolute;left:4px;bottom:4px;background:#0008;color:#fff;border-radius:99px;padding:2px 5px;font-size:9px}@media(max-width:600px){.grid,.fields,.photo-grid{grid-template-columns:1fr}.nav button{font-size:10px}}
-</style></head><body><header><div><small>YUTA & KAHO</small><b>ふたり分担</b></div><div class="header-actions"><span id="versionBadge" class="version-badge">v13</span><button id="updateBtn" class="update-btn">更新</button><button id="status" class="status">共有設定</button></div></header><main><section id="home"></section><section id="schedule" class="hide"></section><section id="teddy" class="hide"></section><section id="list" class="hide"></section><section id="add" class="hide"></section></main><nav class="nav"><button data-tab="home" class="on"><span>🏠</span>ホーム</button><button data-tab="schedule"><span>📅</span>予定</button><button data-tab="teddy"><span>🐶</span>テディ</button><button data-tab="list"><span>✅</span>分担</button><button data-tab="add"><span>＋</span>追加</button></nav><div id="modal" class="modal"><div class="panel"><h2>ふたりで共有</h2><label>家族コード<input id="code" autocomplete="off"></label><button id="connect" class="primary full">このコードで共有する</button></div></div><div id="updateNote" class="update-note"></div><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script><script>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e2e3e5"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>ふたり分担</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#e3e4e6;color:#3d444b;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif}button,input,select{font:inherit}header{position:sticky;top:0;z-index:4;background:#f4f4f5f2;border-bottom:1px solid #d5d5da;padding:13px 15px;display:flex;justify-content:space-between;align-items:center}header small{display:block;color:#e07b24;font-weight:800;letter-spacing:.12em}header b{font-size:21px}.status{border:0;background:#fdeeda;color:#c2410c;border-radius:99px;padding:7px 10px;font-size:11px;font-weight:800}.header-actions{display:flex;align-items:center;gap:6px}.version-badge{font-size:10px;font-weight:900;color:#b06212;background:#f4f4f5;border:1px solid #dcdce0;border-radius:99px;padding:6px 8px;white-space:nowrap}.update-btn{border:0;background:#f97316;color:#fff;border-radius:99px;padding:7px 10px;font-size:11px;font-weight:900;white-space:nowrap}.update-btn:disabled{opacity:.65}.update-note{position:fixed;top:70px;left:50%;transform:translateX(-50%);z-index:20;background:#3f444a;color:#fff;border-radius:99px;padding:9px 14px;font-size:12px;display:none;box-shadow:0 8px 24px #0003}.update-note.show{display:block}main{max-width:850px;margin:auto;padding:12px 12px 82px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:#fcfcfd;border:1px solid #e3e3e7;border-radius:16px;padding:14px;margin-bottom:10px;box-shadow:0 3px 12px #3f444a14}.row{display:flex;justify-content:space-between;gap:8px;align-items:center}.muted{font-size:12px;color:#83878d}.big{font-size:19px;font-weight:900}.orange{color:#f97316;font-weight:800}.bar{height:9px;border-radius:10px;overflow:hidden;display:flex;background:#e3e3e7;margin-top:8px}.bar i:first-child{background:#f97316}.bar i:last-child{background:#b7bcc2}.chip,.day,.primary{border:0;border-radius:11px;padding:9px 11px;font-weight:800}.chip,.day{background:#ececef;color:#5d646c}.on,.primary{background:#f97316!important;color:#fff!important}.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}label{display:block;font-size:12px;color:#767b82;margin-top:7px}input,select{width:100%;padding:9px;margin-top:4px;border:1px solid #d5d5da;border-radius:10px;background:#ffffff}.full{width:100%;margin-top:10px}.nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#f4f4f5;border-top:1px solid #d5d5da;padding-bottom:env(safe-area-inset-bottom)}.nav button{border:0;background:#f4f4f5;padding:9px 1px;color:#a39e93;font-weight:800;font-size:10px;white-space:nowrap;min-width:0}.nav button span{display:block;font-size:18px;line-height:20px}.nav .on{color:#f97316!important;background:#f4f4f5!important}.hide{display:none}.modal{display:none;position:fixed;inset:0;background:#2f333899;z-index:10;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.panel{width:min(420px,100%);padding:20px;background:#fcfcfd;border-radius:18px}.memo{background:#f0f0f2;padding:9px;border-radius:11px;margin:7px 0}.tabs,.days,.addline{display:flex;gap:6px;flex-wrap:wrap}.day{border-radius:99px}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.week button{border:0;border-radius:9px;padding:6px 1px;background:#ececef;color:#5d646c}.week button.on{background:#f97316;color:#fff}.mission{background:linear-gradient(135deg,#fbfaf8,#efeff1);border:1px solid #dddde1}.stage{min-height:96px;display:grid;place-items:center;text-align:center;background:#f4f4f6;border-radius:14px;margin:10px 0}.person{font-size:28px;font-weight:900;color:#e07b24}.stage.spin{animation:pulse .45s infinite alternate}.stage.spin .person{animation:flip .14s infinite}@keyframes pulse{to{transform:scale(1.015);box-shadow:0 0 0 8px #f9731608}}@keyframes flip{from{opacity:.3;transform:translateY(3px)}to{opacity:1;transform:translateY(-2px)}}.candidate{display:flex;gap:6px;margin-top:6px}.candidate span{flex:1;background:#fcfcfd;padding:8px;border-radius:9px}.candidate button{border:0;background:none}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.slot{border:2px solid #dcdce0;border-radius:14px;overflow:hidden;background:#f7f7f8}.slot>div{padding:9px}.slot input{display:none}.empty-photo{aspect-ratio:4/3;display:grid!important;place-items:center;color:#a39e93}.task{display:grid;grid-template-columns:auto 1fr auto;gap:9px;align-items:center;padding:10px 12px;border-left:4px solid #f97316}.task.done{opacity:.66;border-left-color:#34a853}.task.done .task-name{text-decoration:line-through}.check{width:28px;height:28px;border-radius:50%;border:2px solid #f0b27a;background:#fff;color:transparent;font-weight:900}.check.done{background:#34a853;border-color:#34a853;color:#fff}.task-name{font-weight:800}.task-meta{font-size:11px;color:#83878d;margin-top:2px}.who{font-size:11px;background:#e9eaed;color:#5d646c;border-radius:99px;padding:5px 8px;font-weight:800}.comment-row{grid-column:2/4;display:flex;gap:5px}.comment-row input{margin:0;padding:7px}.comment-row button{padding:7px 10px}.nameedit{font-weight:800;font-size:16px}.section-title{margin:14px 0 8px}.done-summary{font-size:12px;color:#767b82;margin-left:5px}.memo-edit{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:end}.memo-edit input{margin:4px 0 0}.memo-edit button{padding:8px 10px}.compact-item{padding:9px 11px}.compact-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:8px;align-items:center}.compact-name{font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.compact-owner{font-size:11px;background:#e9eaed;color:#5d646c;border-radius:99px;padding:5px 8px;font-weight:800}.compact-weight{font-size:11px;color:#767b82;white-space:nowrap}.edit-toggle{border:0;background:#f97316;color:#fff;border-radius:9px;padding:6px 9px;font-size:11px;font-weight:800}.edit-body{border-top:1px solid #e4e4e8;margin-top:9px;padding-top:7px}.history-grid{display:grid;grid-template-columns:1fr;gap:10px}.history-day{display:grid;grid-template-columns:54px minmax(0,1fr);border:1px solid #dcdce0;border-radius:12px;overflow:hidden;background:#fcfcfd;min-width:0}.history-date{display:grid;place-items:center;padding:8px 5px;font-size:12px;font-weight:900;background:#eeeef0;border-right:1px solid #dcdce0}.history-photos{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#dcdce0;min-width:0}.history-pic{position:relative;min-height:116px;max-height:220px;background:#f1f1f3;display:grid;place-items:center;color:#a39e93;font-size:10px;overflow:hidden}.history-pic img{width:100%;height:100%;max-height:220px;object-fit:contain;background:#f1f1f3}.history-pic span{position:absolute;left:4px;bottom:4px;background:#0008;color:#fff;border-radius:99px;padding:2px 5px;font-size:9px}@media(max-width:600px){.grid,.fields,.photo-grid{grid-template-columns:1fr}.nav button{font-size:10px}}
+/* ===== real: photo background + glassmorphism ===== */
+body{background:#b9bcbf}
+.bg-photo{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 82%}.bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 82%;background:url("teddy-poster.webp") 50% 82%/cover no-repeat}
+.bg-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 26%,rgba(0,0,0,0) 68%,rgba(0,0,0,.10))}
+
+.heart{position:fixed;z-index:60;font-size:15px;pointer-events:none;animation:heartUp 1.15s ease-out forwards}
+@keyframes heartUp{to{transform:translateY(-42px) scale(1.2);opacity:0}}
+@media (prefers-reduced-motion: reduce){.bg-video{display:none}}
+header{z-index:40;background:#f4f4f5d9;border-bottom:1px solid #d5d5da99;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3)}
+main{position:relative;z-index:2;pointer-events:none;padding-bottom:110px}
+main .card,main .grid,main button,main input,main select,main textarea,main a,main label,main .slot,main .history-day,main .tabs,main .week,main #radarMap{pointer-events:auto}
+.card{background:#fcfcfdc9;border:1px solid #ffffffb3;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 4px 18px #3f444a2e}
+.panel{background:#fcfcfdf5}
+input,select{background:#ffffffe6}
+.memo{background:#f0f0f2c9}
+.slot{background:#f7f7f8c9}
+.candidate span{background:#fcfcfdc9}
+.history-day{background:#fcfcfdc9}
+.stage{background:#f4f4f6c9}
+.week button{background:#ececefc9}
+.chip,.day{background:#ececefd6}
+.nav{z-index:40;background:#f4f4f5e0;border-top:1px solid #d5d5da99;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);grid-template-columns:repeat(6,minmax(0,1fr))}
+.nav button{background:transparent}
+.nav .on{background:transparent!important}
+/* ===== ouchi tab ===== */
+.wx-now{display:flex;align-items:center;gap:14px}
+.wx-ico{font-size:46px;line-height:1}
+.wx-temp{font-size:34px;font-weight:900;line-height:1.05}
+.hourly{display:flex;gap:7px;overflow-x:auto;padding:8px 2px 4px;-webkit-overflow-scrolling:touch}
+.hour{min-width:54px;text-align:center;background:#ffffffa6;border:1px solid #e3e3e7;border-radius:12px;padding:7px 3px;font-size:11px;line-height:1.5}
+.hour b{display:block;font-size:13px}
+.daily-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px solid #e4e4e8cc;font-size:13px}
+.daily-row:last-child{border-bottom:0}
+.gomi-big{font-size:21px;font-weight:900;line-height:1.35}
+.gomi-today{border-left:4px solid #f97316;padding-left:10px;margin-bottom:10px}
+.gomi-tomorrow{border-left:4px solid #b7bcc2;padding-left:10px;margin-bottom:12px}
+.gomi-row{display:flex;justify-content:space-between;gap:8px;padding:6px 2px;border-bottom:1px solid #e4e4e8cc;font-size:12.5px}
+.gomi-row:last-child{border-bottom:0}
+.gomi-none{color:#9aa0a6}
+#radarMap{height:300px;border-radius:14px;overflow:hidden;z-index:0;background:#dfe7ee}
+.ouchi-note{font-size:11px;color:#767b82;margin-top:8px}
+.wx-err{color:#c0392b;font-size:12px}
+</style></head><body><div class="bg-photo" aria-hidden="true"><img class="bg-poster" src="teddy-poster.webp" alt=""><video class="bg-video" autoplay muted loop playsinline preload="auto" poster="teddy-poster.webp"><source src="teddy-bg.mp4" type="video/mp4"></video></div><header><div><small>YUTA & KAHO</small><b>ふたり分担</b></div><div class="header-actions"><span id="versionBadge" class="version-badge">v14</span><button id="updateBtn" class="update-btn">更新</button><button id="status" class="status">共有設定</button></div></header><main><section id="home"></section><section id="schedule" class="hide"></section><section id="teddy" class="hide"></section><section id="list" class="hide"></section><section id="add" class="hide"></section><section id="ouchi" class="hide"><div class="card"><h3>🌦️ 松山の天気</h3><div id="wxBody"><p class="muted">読み込み中…</p></div></div><div class="card"><h3>🗑️ ゴミカレンダー（東雲地区）</h3><div id="gomiBody"></div><p class="ouchi-note">※年末年始など通常と異なる収集日があります。松山市の案内でご確認ください。</p></div><div class="card"><h3>🌧️ 雨雲レーダー（松山）</h3><div id="radarMap"></div><p class="ouchi-note"><span id="radarTime"></span>レーダーが表示されない場合は <a href="https://weathernews.jp/s/radar/" target="_blank" rel="noopener">ウェザーニュースの雨雲レーダー</a> をご覧ください。</p></div></section></main><nav class="nav"><button data-tab="home" class="on"><span>🏠</span>ホーム</button><button data-tab="schedule"><span>📅</span>予定</button><button data-tab="teddy"><span>🐶</span>テディ</button><button data-tab="list"><span>✅</span>分担</button><button data-tab="add"><span>＋</span>追加</button><button data-tab="ouchi"><span>🏡</span>おうち</button></nav><div id="modal" class="modal"><div class="panel"><h2>ふたりで共有</h2><label>家族コード<input id="code" autocomplete="off"></label><button id="connect" class="primary full">このコードで共有する</button></div></div><div id="updateNote" class="update-note"></div><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script><script>
 const cfg={apiKey:"AIzaSyCrc6r8m-kpjHBzZ4EDGngAemb-5EVzGEg",authDomain:"ykshare-cbb64.firebaseapp.com",projectId:"ykshare-cbb64",storageBucket:"ykshare-cbb64.firebasestorage.app",messagingSenderId:"1089125944461",appId:"1:1089125944461:web:64feb1ebbd5cbedb0da6c4"};firebase.initializeApp(cfg);const db=firebase.firestore(),P=['ゆた','かほ','共同'],D=['月','火','水','木','金','土','日'];
 const seed=[{id:1,type:'money',cat:'住まい',name:'家賃',owner:'ゆた',weight:5,amount:90000,memo:''},{id:2,type:'money',cat:'生活費',name:'光熱費',owner:'かほ',weight:2,amount:18000,memo:''},{id:3,type:'money',cat:'生活費',name:'食費',owner:'共同',weight:4,amount:50000,memo:''},{id:4,type:'chore',cat:'料理',name:'献立を考える',owner:'かほ',weight:3,days:['月','火','水','木','金'],memo:''},{id:5,type:'chore',cat:'料理',name:'料理を作る',owner:'かほ',weight:5,days:['月','火','水','木','金'],memo:''},{id:6,type:'chore',cat:'料理',name:'食器・台所の片付け',owner:'ゆた',weight:4,days:D.slice(),memo:''}];
 let items=JSON.parse(localStorage.getItem('fb-items')||'null')||seed,missions=['ポスト確認','段ボールを畳む','ゴミ箱チェック','テディ用品の補充'],photos={},draw=null,completions={},expanded=new Set(),code=localStorage.getItem('fb-code')||'',ref,unsub,cal=new Date(),filter='all',drawing=false;const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),yen=n=>new Intl.NumberFormat('ja-JP',{style:'currency',currency:'JPY',maximumFractionDigits:0}).format(n||0),dow=d=>D[(d.getDay()+6)%7],dateKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -12,7 +55,7 @@ function last7Keys(){let a=[];for(let i=0;i<7;i++){let d=new Date();d.setDate(d.
 function slot(w,l){let p=(photos[dateKey(new Date())]||{})[w];return `<div class="slot"><div><b>${l}の1枚</b></div>${p?.data?`<img class="photo" src="${p.data}" alt="今日のテディ">`:`<div class="empty-photo">まだ写真がありません</div>`}<div><label class="chip" style="display:block;text-align:center">📷 写真を選ぶ<input type="file" accept="image/*" data-photo="${w}"></label></div></div>`}
 function weekHistory(){return last7Keys().map(k=>{let d=photos[k]||{},dt=new Date(k+'T00:00:00'),label=`${dt.getMonth()+1}/${dt.getDate()}`;return `<div class="history-day"><div class="history-date">${label}</div><div class="history-photos">${historyPic(d.yuta,'ゆた')}${historyPic(d.kaho,'かほ')}</div></div>`}).join('')}
 function historyPic(p,l){return `<div class="history-pic">${p?.data?`<img src="${p.data}" alt="${l}のテディ">`:'写真なし'}<span>${l}</span></div>`}
-function renderHome(){let a=total('money','ゆた'),b=total('money','かほ'),c=total('chore','ゆた'),d=total('chore','かほ');$('#home').innerHTML=`<div class="grid">${bal('💴 お金の負担',a,b,yen)}${bal('🏠 家事の負担',c,d,n=>n.toFixed(1)+' pt')}</div><div class="card"><h3>💬 気づきメモ</h3>${items.filter(i=>i.memo).map(i=>`<div class="memo"><b>${esc(i.name)}</b><div class="memo-edit"><input value="${esc(i.memo)}" data-id="${i.id}" data-k="memo"><button class="chip" data-clearmemo="${i.id}">削除</button></div></div>`).join('')||'<p class="muted">メモはありません</p>'}</div>${sudden()}`}
+function renderHome(){let a=total('money','ゆた'),b=total('money','かほ'),c=total('chore','ゆた'),d=total('chore','かほ');$('#home').innerHTML=`<div class="grid">${bal('💴 お金の負担',a,b,yen)}${bal('🏠 家事の負担',c,d,n=>n.toFixed(1)+' pt')}</div><div class="card"><h3>💬 気づきメモ</h3>${items.filter(i=>i.memo).map(i=>`<div class="memo"><b>${esc(i.name)}</b><div class="memo-edit"><input value="${esc(i.memo)}" data-id="${i.id}" data-k="memo"><button class="chip" data-clearmemo="${i.id}">削除</button></div></div>`).join('')||'<p class="muted">メモはありません</p>'}</div>`}
 function renderTeddy(){$('#teddy').innerHTML=`<div class="card"><div class="row"><h2>🐶 今日のテディ</h2><span class="muted">1日1枚ずつ共有</span></div><div class="photo-grid">${slot('yuta','ゆた')}${slot('kaho','かほ')}</div></div><div class="card"><h3>直近1週間</h3><div class="history-grid">${weekHistory()}</div></div>`}
 function editor(i){let open=expanded.has(String(i.id));return `<div class="card compact-item"><div class="compact-row"><div class="compact-name">${esc(i.name)}</div><span class="compact-owner">${i.owner}</span><span class="compact-weight">W${i.weight}</span><button class="edit-toggle" data-expand="${i.id}">${open?'閉じる':'編集'}</button></div>${open?`<div class="edit-body"><button data-del="${i.id}" style="float:right;border:0;background:none">🗑️</button><label>項目名<input class="nameedit" value="${esc(i.name)}" data-id="${i.id}" data-k="name"></label><div class="fields"><label>担当<select data-id="${i.id}" data-k="owner">${P.map(x=>`<option ${x===i.owner?'selected':''}>${x}</option>`).join('')}</select></label><label>ウェイト<input type="range" min="1" max="5" value="${i.weight}" data-id="${i.id}" data-k="weight"></label>${i.type==='money'?`<label>月額<input type="number" value="${i.amount||0}" data-id="${i.id}" data-k="amount"></label>`:''}</div>${i.type==='chore'?`<div class="days">${D.map(x=>`<button class="day ${(i.days||[]).includes(x)?'on':''}" data-day="${x}" data-id="${i.id}">${x}</button>`).join('')}</div>`:''}<label>共有メモ<input value="${esc(i.memo||'')}" data-id="${i.id}" data-k="memo"></label></div>`:''}</div>`}
 function renderList(){$('#list').innerHTML=`<div class="tabs">${[['all','すべて'],['money','お金'],['chore','家事']].map(x=>`<button class="chip ${filter===x[0]?'on':''}" data-filter="${x[0]}">${x[1]}</button>`).join('')}</div><br>${items.filter(i=>filter==='all'||i.type===filter).map(editor).join('')}`}
@@ -24,4 +67,145 @@ async function checkLatestVersion(){try{let r=await fetch('./version.json?t='+Da
 async function forceUpdate(){let b=$('#updateBtn');b.disabled=true;b.textContent='更新中';updateMessage('最新版を確認しています');try{if('serviceWorker'in navigator){let regs=await navigator.serviceWorker.getRegistrations();await Promise.all(regs.map(r=>r.unregister()))}if('caches'in window){let keys=await caches.keys();await Promise.all(keys.map(k=>caches.delete(k)))}let latest=await checkLatestVersion();sessionStorage.setItem('fb-updated','1');location.replace('./index.html?update='+Date.now()+'&v='+latest)}catch(e){console.error(e);b.disabled=false;b.textContent='更新';updateMessage('更新に失敗しました。通信状態を確認してください')}}
 $('#updateBtn').onclick=forceUpdate;checkLatestVersion();if(sessionStorage.getItem('fb-updated')){sessionStorage.removeItem('fb-updated');setTimeout(()=>updateMessage('最新版 v'+APP_VERSION+' を表示しています'),400)};
 $('#status').onclick=()=>{$('#code').value=code;$('#modal').classList.add('show')};$('#connect').onclick=()=>connect($('#code').value);if(code)connect(code);else $('#modal').classList.add('show');if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');
-</script></body></html>
+</script><script>
+(function(){
+var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function spawn(x,y){
+ var n=reduced?1:3;
+ for(var i=0;i<n;i++){(function(i){
+  var s=document.createElement('span');s.className='heart';s.textContent='\u2764\uFE0F';
+  s.style.left=(x-8+(i-1)*17+(Math.random()*6-3))+'px';
+  s.style.top=(y-16-Math.random()*8)+'px';
+  if(i)s.style.animationDelay=(i*0.09)+'s';
+  document.body.appendChild(s);
+  setTimeout(function(){s.remove()},1300+i*90);
+ })(i)}
+}
+document.addEventListener('pointerdown',function(e){
+ if(e.target.closest('button,input,select,textarea,a,label,.card,.panel,.nav,header,.modal,.leaflet-container'))return;
+ spawn(e.clientX,e.clientY);
+});
+})();
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+"use strict";
+var LAT=33.8392,LON=132.7657,DOW=['日','月','火','水','木','金','土'];
+function pad(n){return String(n).padStart(2,'0')}
+function $(id){return document.getElementById(id)}
+/* ---------- weather (Open-Meteo) ---------- */
+var WMO={0:['☀️','晴れ'],1:['🌤️','晴れ'],2:['⛅','晴れ時々曇り'],3:['☁️','曇り'],45:['🌫️','霧'],48:['🌫️','霧'],51:['🌦️','霧雨'],53:['🌦️','霧雨'],55:['🌦️','霧雨'],56:['🌦️','霧雨'],57:['🌦️','霧雨'],61:['🌧️','雨'],63:['🌧️','雨'],65:['🌧️','強い雨'],66:['🌧️','雨'],67:['🌧️','雨'],71:['❄️','雪'],73:['❄️','雪'],75:['❄️','雪'],77:['❄️','雪'],80:['🌧️','にわか雨'],81:['🌧️','にわか雨'],82:['🌧️','にわか雨'],85:['❄️','雪'],86:['❄️','雪'],95:['⛈️','雷雨'],96:['⛈️','雷雨'],99:['⛈️','雷雨']};
+function wx(c){return WMO[c]||['🌡️','—']}
+var wxLoadedAt=0;
+function loadWeather(force){
+  var now=Date.now();if(!force&&wxLoadedAt&&now-wxLoadedAt<600000)return;wxLoadedAt=now;
+  var url='https://api.open-meteo.com/v1/forecast?latitude='+LAT+'&longitude='+LON+
+    '&current=temperature_2m,weather_code,precipitation'+
+    '&hourly=temperature_2m,precipitation_probability,precipitation'+
+    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max'+
+    '&timezone=Asia%2FTokyo&forecast_days=7';
+  fetch(url).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()}).then(function(d){
+    var cur=d.current,cw=wx(cur.weather_code);
+    var h='<div class="wx-now"><div class="wx-ico">'+cw[0]+'</div><div><div class="wx-temp">'+
+      Math.round(cur.temperature_2m)+'℃</div><div class="muted">松山市 ／ '+cw[1]+
+      (cur.precipitation?' ／ 降水 '+cur.precipitation+'mm':'')+'</div></div></div>';
+    /* hourly: from current hour, 12 hours */
+    var times=d.hourly.time,curH=cur.time.slice(0,13),idx=times.findIndex(function(t){return t.slice(0,13)===curH});
+    if(idx<0)idx=0;
+    h+='<div class="hourly">';
+    for(var i=idx;i<Math.min(idx+12,times.length);i++){
+      var pp=d.hourly.precipitation_probability?d.hourly.precipitation_probability[i]:null;
+      h+='<div class="hour">'+times[i].slice(11,16)+'<b>'+Math.round(d.hourly.temperature_2m[i])+'℃</b>'+
+        '☂️ '+(pp==null?'—':pp+'%')+'<br>'+(d.hourly.precipitation[i]||0)+'mm</div>';
+    }
+    h+='</div>';
+    /* daily */
+    h+='<div style="margin-top:8px">';
+    for(var j=0;j<d.daily.time.length;j++){
+      var dt=new Date(d.daily.time[j]+'T00:00:00'),dw=wx(d.daily.weather_code[j]);
+      var label=j===0?'今日':(d.daily.time[j].slice(5).replace('-','/')+'（'+DOW[dt.getDay()]+'）');
+      var pp2=d.daily.precipitation_probability_max?d.daily.precipitation_probability_max[j]:null;
+      h+='<div class="daily-row"><span>'+label+'</span><span>'+dw[0]+' '+dw[1]+'</span>'+
+        '<span><b style="color:#e07b24">'+Math.round(d.daily.temperature_2m_max[j])+'℃</b> / '+
+        Math.round(d.daily.temperature_2m_min[j])+'℃</span><span>☂️ '+(pp2==null?'—':pp2+'%')+'</span></div>';
+    }
+    h+='</div>';
+    $('wxBody').innerHTML=h;
+  }).catch(function(e){
+    $('wxBody').innerHTML='<p class="wx-err">天気を取得できませんでした（'+e.message+'）。通信環境を確認して、タブを開き直してください。</p>';
+  });
+}
+/* ---------- garbage calendar (Matsuyama Shinonome, FY2026 rules) ---------- */
+var ANCHOR_FRI=new Date(2026,11,4); /* 2026-12-04 Fri = paper */
+function gomiFor(date){
+  var d=new Date(date.getFullYear(),date.getMonth(),date.getDate());
+  var dow=d.getDay(),out=[];
+  if(dow===1||dow===4)out.push({name:'燃えるごみ',until:'朝7時まで'});
+  else if(dow===3)out.push({name:'プラスチック製容器包装',until:'朝8時まで'});
+  else if(dow===5){
+    var weeks=Math.round((d-ANCHOR_FRI)/604800000);
+    out.push({name:(weeks%2===0)?'紙類':'金属・ガラス類',until:''});
+  }else if(dow===2){
+    var nth=Math.ceil(d.getDate()/7),mon=d.getMonth()+1;
+    if(nth===1||nth===3)out.push({name:'ペットボトル',until:''});
+    else if(nth===4)out.push({name:'埋立ごみ',until:''});
+    else if(nth===2&&[2,5,8,11].indexOf(mon)>=0)out.push({name:'水銀系ごみ',until:''});
+  }
+  return out;
+}
+function gomiText(date){
+  var g=gomiFor(date);
+  if(!g.length)return null;
+  return g.map(function(x){return x.name+(x.until?'（'+x.until+'）':'')}).join('・');
+}
+function renderGomi(){
+  var today=new Date(),tom=new Date();tom.setDate(today.getDate()+1);
+  function dl(d){return (d.getMonth()+1)+'/'+d.getDate()+'（'+DOW[d.getDay()]+'）'}
+  var h='<div class="gomi-today"><div class="muted">今日 '+dl(today)+'</div><div class="gomi-big">'+
+    (gomiText(today)||'収集なし')+'</div></div>';
+  h+='<div class="gomi-tomorrow"><div class="muted">明日 '+dl(tom)+'</div><div class="gomi-big" style="font-size:17px">'+
+    (gomiText(tom)||'収集なし')+'</div></div>';
+  h+='<div>';
+  for(var i=0;i<21;i++){
+    var d=new Date();d.setDate(today.getDate()+i);
+    var t=gomiText(d);
+    h+='<div class="gomi-row"><span>'+dl(d)+'</span><span class="'+(t?'':'gomi-none')+'">'+(t||'収集なし')+'</span></div>';
+  }
+  h+='</div>';
+  $('gomiBody').innerHTML=h;
+}
+/* ---------- rain radar (RainViewer + Leaflet) ---------- */
+var radarMap=null,radarLayer=null,radarFrames=[],radarIdx=0,radarTimer=null;
+function initRadar(){
+  if(radarMap){radarMap.invalidateSize();return}
+  if(typeof L==='undefined'){$('radarTime').textContent='地図ライブラリを読み込めませんでした。';return}
+  radarMap=L.map('radarMap',{scrollWheelZoom:false}).setView([LAT,LON],9);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:18}).addTo(radarMap);
+  L.marker([LAT,LON]).addTo(radarMap);
+  fetch('https://api.rainviewer.com/public/weather-maps.json').then(function(r){return r.json()}).then(function(d){
+    radarFrames=(d.radar&&d.radar.past)?d.radar.past.slice(-8):[];
+    if(!radarFrames.length)throw new Error('no frames');
+    radarLayer=L.tileLayer('',{opacity:.62,zIndex:10}).addTo(radarMap);
+    function step(){
+      var f=radarFrames[radarIdx%radarFrames.length];radarIdx++;
+      radarLayer.setUrl('https://tilecache.rainviewer.com'+f.path+'/256/{z}/{x}/{y}/2/1_1.png');
+      var t=new Date(f.time*1000);
+      $('radarTime').textContent='レーダー時刻: '+pad(t.getHours())+':'+pad(t.getMinutes())+'（自動更新中）／ ';
+    }
+    step();radarTimer=setInterval(step,900);
+  }).catch(function(){
+    $('radarTime').textContent='レーダーデータを取得できませんでした。下のリンクからご確認ください。';
+  });
+}
+/* ---------- init / tab hooks ---------- */
+renderGomi();
+document.addEventListener('click',function(e){
+  var b=e.target.closest&&e.target.closest('button');if(!b||b.dataset.tab!=='ouchi')return;
+  loadWeather(false);
+  setTimeout(initRadar,60);
+});
+if(!$('ouchi').classList.contains('hide')){loadWeather(false)}
+})();
+</script>
+</body></html>
