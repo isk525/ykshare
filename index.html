@@ -3,7 +3,7 @@
 /* ===== real: photo background + glassmorphism ===== */
 body{background:#b9bcbf}
 .bg-photo{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
-.bg-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 68%}.bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 68%;background:url("teddy-poster.webp") 50% 68%/cover no-repeat}
+.bg-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 80%}.bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 80%;background:url("teddy-poster.webp") 50% 80%/cover no-repeat}
 .bg-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 26%,rgba(0,0,0,0) 68%,rgba(0,0,0,.10))}
 
 .heart{position:fixed;z-index:60;font-size:15px;pointer-events:none;animation:heartUp 1.15s ease-out forwards}
@@ -43,6 +43,20 @@ input,select{background:#ffffffd9}
 #radarMap{height:300px;border-radius:14px;overflow:hidden;z-index:0;background:#dfe7ee}
 .ouchi-note{font-size:11px;color:#767b82;margin-top:8px}
 .wx-err{color:#c0392b;font-size:12px}
+/* ===== home tab compact (Teddy video visibility) ===== */
+#home .card{padding:9px 10px;margin-bottom:8px;border-radius:13px}
+#home .card h3{margin:0 0 6px;font-size:14px;line-height:1.3}
+#home .grid{grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+#home .grid .card{margin-bottom:0}
+#home .grid .card .row{gap:4px}
+#home .grid .card .row>div{min-width:0}
+#home .grid .card .row b{font-size:14px;white-space:nowrap}
+#home .muted{font-size:11px}
+#home .bar{height:7px;margin-top:5px}
+#home .memo{padding:6px 8px;margin:5px 0;border-radius:9px}
+#home .memo b{font-size:13px}
+#home .memo-edit input{padding:6px 8px}
+#home .memo-edit button{padding:6px 8px}
 </style></head><body><div class="bg-photo" aria-hidden="true"><img class="bg-poster" src="teddy-poster.webp" alt=""><video class="bg-video" autoplay muted loop playsinline preload="auto" poster="teddy-poster.webp"><source src="teddy-bg.mp4" type="video/mp4"></video></div><header><div><small>YUTA & KAHO</small><b>ふたり分担</b></div><div class="header-actions"><span id="versionBadge" class="version-badge">v14</span><button id="updateBtn" class="update-btn">更新</button><button id="status" class="status">共有設定</button></div></header><main><section id="home"></section><section id="schedule" class="hide"></section><section id="teddy" class="hide"></section><section id="list" class="hide"></section><section id="add" class="hide"></section><section id="ouchi" class="hide"><div class="card"><h3>🌦️ 松山の天気</h3><div id="wxBody"><p class="muted">読み込み中…</p></div></div><div class="card"><h3>🗑️ ゴミカレンダー（東雲地区）</h3><div id="gomiBody"></div><p class="ouchi-note">※年末年始など通常と異なる収集日があります。松山市の案内でご確認ください。</p></div><div class="card"><h3>🌧️ 雨雲レーダー（松山）</h3><div id="radarMap"></div><p class="ouchi-note"><span id="radarTime"></span>レーダーが表示されない場合は <a href="https://weathernews.jp/s/radar/" target="_blank" rel="noopener">ウェザーニュースの雨雲レーダー</a> をご覧ください。</p></div></section></main><nav class="nav"><button data-tab="home" class="on"><span>🏠</span>ホーム</button><button data-tab="schedule"><span>📅</span>予定</button><button data-tab="teddy"><span>🐶</span>テディ</button><button data-tab="list"><span>✅</span>分担</button><button data-tab="add"><span>＋</span>追加</button><button data-tab="ouchi"><span>🏡</span>おうち</button></nav><div id="modal" class="modal"><div class="panel"><h2>ふたりで共有</h2><label>家族コード<input id="code" autocomplete="off"></label><button id="connect" class="primary full">このコードで共有する</button></div></div><div id="updateNote" class="update-note"></div><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script><script>
 const cfg={apiKey:"AIzaSyCrc6r8m-kpjHBzZ4EDGngAemb-5EVzGEg",authDomain:"ykshare-cbb64.firebaseapp.com",projectId:"ykshare-cbb64",storageBucket:"ykshare-cbb64.firebasestorage.app",messagingSenderId:"1089125944461",appId:"1:1089125944461:web:64feb1ebbd5cbedb0da6c4"};firebase.initializeApp(cfg);const db=firebase.firestore(),P=['ゆた','かほ','共同'],D=['月','火','水','木','金','土','日'];
 const seed=[{id:1,type:'money',cat:'住まい',name:'家賃',owner:'ゆた',weight:5,amount:90000,memo:''},{id:2,type:'money',cat:'生活費',name:'光熱費',owner:'かほ',weight:2,amount:18000,memo:''},{id:3,type:'money',cat:'生活費',name:'食費',owner:'共同',weight:4,amount:50000,memo:''},{id:4,type:'chore',cat:'料理',name:'献立を考える',owner:'かほ',weight:3,days:['月','火','水','木','金'],memo:''},{id:5,type:'chore',cat:'料理',name:'料理を作る',owner:'かほ',weight:5,days:['月','火','水','木','金'],memo:''},{id:6,type:'chore',cat:'料理',name:'食器・台所の片付け',owner:'ゆた',weight:4,days:D.slice(),memo:''}];
