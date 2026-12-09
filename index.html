@@ -3,26 +3,26 @@
 /* ===== real: photo background + glassmorphism ===== */
 body{background:#b9bcbf}
 .bg-photo{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
-.bg-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 82%}.bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 82%;background:url("teddy-poster.webp") 50% 82%/cover no-repeat}
+.bg-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 68%}.bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 68%;background:url("teddy-poster.webp") 50% 68%/cover no-repeat}
 .bg-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 26%,rgba(0,0,0,0) 68%,rgba(0,0,0,.10))}
 
 .heart{position:fixed;z-index:60;font-size:15px;pointer-events:none;animation:heartUp 1.15s ease-out forwards}
 @keyframes heartUp{to{transform:translateY(-42px) scale(1.2);opacity:0}}
 @media (prefers-reduced-motion: reduce){.bg-video{display:none}}
-header{z-index:40;background:#f4f4f5d9;border-bottom:1px solid #d5d5da99;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3)}
+header{z-index:40;background:#f4f4f5ad;border-bottom:1px solid #d5d5da99;backdrop-filter:blur(10px) saturate(1.3);-webkit-backdrop-filter:blur(10px) saturate(1.3);text-shadow:0 1px 3px #ffffff8c}
 main{position:relative;z-index:2;pointer-events:none;padding-bottom:110px}
 main .card,main .grid,main button,main input,main select,main textarea,main a,main label,main .slot,main .history-day,main .tabs,main .week,main #radarMap{pointer-events:auto}
-.card{background:#fcfcfdc9;border:1px solid #ffffffb3;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 4px 18px #3f444a2e}
-.panel{background:#fcfcfdf5}
-input,select{background:#ffffffe6}
-.memo{background:#f0f0f2c9}
-.slot{background:#f7f7f8c9}
-.candidate span{background:#fcfcfdc9}
-.history-day{background:#fcfcfdc9}
-.stage{background:#f4f4f6c9}
-.week button{background:#ececefc9}
-.chip,.day{background:#ececefd6}
-.nav{z-index:40;background:#f4f4f5e0;border-top:1px solid #d5d5da99;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);grid-template-columns:repeat(6,minmax(0,1fr))}
+.card{background:#fcfcfd8c;border:1px solid #ffffffcc;backdrop-filter:blur(8px) saturate(1.15);-webkit-backdrop-filter:blur(8px) saturate(1.15);box-shadow:0 6px 24px #3f444a47;text-shadow:0 1px 3px #ffffff73}
+.panel{background:#fcfcfde8}
+input,select{background:#ffffffd9}
+.memo{background:#f0f0f28c}
+.slot{background:#f7f7f88c}
+.candidate span{background:#fcfcfd8c}
+.history-day{background:#fcfcfd8c}
+.stage{background:#f4f4f68c}
+.week button{background:#ececef9e}
+.chip,.day{background:#ececefb3}
+.nav{z-index:40;background:#f4f4f5ad;border-top:1px solid #d5d5da99;backdrop-filter:blur(10px) saturate(1.3);-webkit-backdrop-filter:blur(10px) saturate(1.3);grid-template-columns:repeat(6,minmax(0,1fr))}
 .nav button{background:transparent}
 .nav .on{background:transparent!important}
 /* ===== ouchi tab ===== */
@@ -30,7 +30,7 @@ input,select{background:#ffffffe6}
 .wx-ico{font-size:46px;line-height:1}
 .wx-temp{font-size:34px;font-weight:900;line-height:1.05}
 .hourly{display:flex;gap:7px;overflow-x:auto;padding:8px 2px 4px;-webkit-overflow-scrolling:touch}
-.hour{min-width:54px;text-align:center;background:#ffffffa6;border:1px solid #e3e3e7;border-radius:12px;padding:7px 3px;font-size:11px;line-height:1.5}
+.hour{min-width:54px;text-align:center;background:#ffffff80;border:1px solid #e3e3e7;border-radius:12px;padding:7px 3px;font-size:11px;line-height:1.5}
 .hour b{display:block;font-size:13px}
 .daily-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px solid #e4e4e8cc;font-size:13px}
 .daily-row:last-child{border-bottom:0}
